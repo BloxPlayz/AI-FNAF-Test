@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Night Shift: Circuit Breach (Mobile)</title>
+
+<!-- Mobile optimization -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: black;
+  color: #0f0;
+  font-family: monospace;
+  text-align: center;
+  touch-action: manipulation;
+}
+
+#game {
+  padding: 15px;
+}
+
+h1 {
+  font-size: 1.6em;
+}
+
+.stat {
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+
+#status {
+  min-height: 40px;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+button {
+  width: 48%;
+  height: 80px;
+  font-size: 1.2em;
+  background: black;
+  color: #0f0;
+  border: 2px solid #0f0;
+  border-radius: 10px;
+}
+
+button:active {
+  background: #0f0;
+  color: black;
+}
+
+#desktopWarning {
+  display: none;
+  color: red;
+  padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<div id="desktopWarning">
+  ⚠️ This game is designed for MOBILE ONLY.<br>
+  Please open it on a phone.
+</div>
+
+<div id="game">
+  <h1>Night Shift: Circuit Breach</h1>
+
+  <div class="s
